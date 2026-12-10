@@ -4,6 +4,10 @@
 
 **Badge readers, smart locks, sensors, beacons, keyboards, trackers: list the BLE devices around you from their advertisements alone, and the ones that need a closer look.**
 
+![BLEAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 BLEAudit listens to BLE advertisements — a passive scan on a Linux adapter (no scan requests are sent, nothing
 connects) or a capture file — and lists every device with its address type (public, static, resolvable or
 non-resolvable random), names, manufacturer, services and beacon payloads (iBeacon, Eddystone UID / URL / TLM). It reports:

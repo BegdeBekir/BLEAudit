@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="909" height="492" viewBox="0 0 909 492" role="img" aria-label="bleaudit — sample BLE sniffer capture">
+<rect width="909" height="492" rx="10" fill="#0d1117"/>
+<rect width="909" height="30" rx="10" fill="#161b22"/><rect y="20" width="909" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="454" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">bleaudit — sample BLE sniffer capture</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">bleaudit --pcap ble.pcap</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">ADDRESS            TYPE        NAME             VENDOR  WHAT                                  CONN  RSSI  PKTS</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">-----------------  ----------  ---------------  ------  ------------------------------------  ----  ----  ----</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">00:15:83:aa:bb:01  public      HC-08                                                          yes         1</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">00:1a:7d:00:00:07  public      Logi K380                HID                                   yes         1</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">4a:00:00:00:00:03  resolvable                   Apple   iBeacon                                           1</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">54:00:00:00:00:02  resolvable  Front Door Lock                                                yes         1</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">5b:00:00:00:00:04  resolvable                           Eddystone-URL, Eddystone                          1</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">61:00:00:00:00:08  resolvable  Glucose Meter            Glucose                               yes         1</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">6c:00:00:00:00:05  resolvable                   Apple   Apple Find My (AirTag / lost device)              1</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">7d:00:00:00:00:06  resolvable                           Tile tracker, Tile                                1</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">c3:11:22:33:44:55  static      DfuTarg                  DFU mode, Nordic DFU                  yes         1</tspan></text>
+<text x="20" y="305"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET             FINDING</tspan></text>
+<text x="20" y="323"><tspan fill="#484f58">--------  -----------------  ----------------------------------------------------------</tspan></text>
+<text x="20" y="341"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      c3:11:22:33:44:55  Device in firmware-update (DFU) mode: DfuTarg</tspan></text>
+<text x="20" y="359"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    00:15:83:aa:bb:01  BLE module with a factory name: HC-08</tspan></text>
+<text x="20" y="377"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    54:00:00:00:00:02  Access control device over BLE: Front Door Lock</tspan></text>
+<text x="20" y="395"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    61:00:00:00:00:08  Medical/security / building device over BLE: Glucose Meter</tspan></text>
+<text x="20" y="413"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       ble                3 named device(s) use a fixed Bluetooth address</tspan></text>
+<text x="20" y="431"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      ble                2 tracking tag(s) in range</tspan></text>
+<text x="20" y="449"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      ble                Eddystone-URL beacon(s) broadcasting links</tspan></text>
+<text x="20" y="467"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      ble                1 Bluetooth keyboard / HID device(s) advertising</tspan></text>
+</g>
+</svg>
